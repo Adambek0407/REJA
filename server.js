@@ -3,19 +3,15 @@ const express = require("express");
 const app = express();
 const http = require("http");
 const fs = require("fs");
+const path = require("path");
 
-let user;
-fs.readFile("database/user.json", "utf8", (err, data) => {
-  if(err) {
-    console.log("ERROR", err);
-  } else {
-    user = JSON.parse(data)
-  }
-});
+const user = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "database/user.json"), "utf8")
+);
 
 // 1 Kirish code; // Expresga kirib kelayotgan ma'lumotlarga bog'liq bo'lgan kodlar
 
-app.use(express.static("public"));
+app.use(express.static(path.join(__dirname, "public")));
 // har qanday browser dan kirib kelayotga zaproslar un public folderi ochiq(kora oladi) degan manoni beradi
 app.use(express.json()); // json formatidagi datani object ga o'girib beradi
 app.use(express.urlencoded({ extended: true }));
@@ -25,7 +21,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // 3 Views code
 
-app.set("views", "views");
+app.set("views", path.join(__dirname, "views"));
 app.set("view engine", "ejs");
 
 // 4 Routing code

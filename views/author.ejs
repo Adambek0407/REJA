@@ -1,1 +1,250 @@
-<div> HELLO WORLD YOU ARE IN AUTHORS </div>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/main.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" rel="stylesheet"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.min.js" integrity="sha512-e4zOZ7FnTZI7kJRWkYI2JKl3+U1FbaFBGa6dOOO6uzKg78sRp48AqLVMpOPjezjoSn4M8RsrbBAvQclR3x7riA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Portfolio</title>
+</head>
+
+<body>
+ <div class="frame">
+    <div class="main-frame">
+        <!-- LEFT FRAME-->
+        <div class="left-frame">
+            <div class="left-1">
+                <div class="left-1-1">
+                    <img src="/author/images/Profile.png"
+                    width="156px"
+                    height="142px"
+                    alt="" />
+                </div>
+                <div class="left-1-2"><%=user.name%></div>
+                <div class="left-1-3"><%=user.profession%></div>
+                <div class="left-icons">
+                   <a class="link-href" href="">
+                    <div class="icon">
+                        <img src="/author/icon/Icons-facebook.svg" class="icon-1" />
+                    </div>
+                   </a>
+                   <a class="link-href" href="">
+                    <div class="icon">
+                        <img src="/author/icon/Icons-instagram.svg" class="icon-1" />
+                    </div>
+                   </a>
+                   <a class="link-href" href="">
+                    <div class="icon">
+                        <img src="/author/icon/Icons-twitter.svg" class="icon-1" />
+                    </div>
+                   </a>
+                   <a class="link-href" href="">
+                    <div class="icon">
+                        <img src="/author/icon/Icons-linkedin.svg" class="icon-1" />
+                    </div>
+                   </a>
+                   <a class="link-href" href="">
+                    <div class="icon">
+                        <img src="/author/icon/Icons-Youtube.svg" class="icon-1" />
+                    </div>
+                   </a>
+                   <a class="link-href" href="">
+                    <div class="icon">
+                        <img src="/author/icon/Icons-dribbble.svg" class="icon-1" />
+                    </div>
+                   </a>
+                </div>
+            </div>
+            <div class="marginer"></div>
+            <div class="left-2">
+                <div class="left-2-1">
+                    <span>Age:</span>
+                    <b><%= user.age %></b>
+                </div>
+                <div class="left-2-1">
+                    <span>Residence:</span>
+                    <b><%= user.residence %></b>
+                </div>
+                <div class="left-2-1">
+                    <span>Freelance:</span>
+                    <b class="green">Available</b>
+                </div>
+                <div class="left-2-1">
+                    <span>Address:</span>
+                    <b><%= user.city %>, Uzbekistan</b>
+                </div>
+            </div>
+            <div class="marginer"></div>
+
+            <!-- LANGUAGES -->
+
+            <div class="left-3">
+                <div class="languages">Languages</div>
+                <div class="language-row">
+                    <span>Uzbek</span>
+                    <span>100%</span>
+                </div>
+                <div class="lan-border">
+                    <i style="width:100%"></i>
+                </div>
+                <div class="language-row">
+                    <span>English</span>
+                    <span>80%</span>
+                </div>
+                <div class="lan-border">
+                    <i style="width:80%"></i>
+                </div>
+                <div class="language-row">
+                    <span>Korean</span>
+                    <span>60%</span>
+                </div>
+                <div class="lan-border">
+                    <i style="width:60%"></i>
+                </div>
+            </div>
+
+            <!-- END LANGUAGES -->
+
+            <div class="marginer"></div>
+
+                 <!-- SKILLS -->
+
+            <div class="left-4">
+                <div class="languages">Skills</div>
+                <% const levels = [90, 85, 80, 75, 85]; (user.skills || []).forEach(function(skill, i) { %>
+                    <div class="language-row">
+                        <span><%= skill %></span>
+                        <span><%= levels[i] || 80 %>%</span>
+                    </div>
+                    <div class="lan-border">
+                        <i class="skill-level-<%= levels[i] || 80 %>"></i>
+                    </div>
+                <% }); %>
+            </div>
+
+            <!-- END SKILLS -->
+
+            <div class="marginer"></div>
+
+            <!-- EXTRA SKILLS      -->
+
+            <div class="left-5">
+                <div class="languages">Extra Skills</div>
+                <% (user.extra_skills || []).forEach(function(skill) { %>
+                <div class="extra-row">
+                    <a class="extra-icon" href="">
+                        <div class="icon">
+                            <img src="/author/icon/Icons.svg" />
+                        </div>
+                    </a>
+                    <%= skill %>
+                </div><% }); %>
+            </div>
+
+             <!-- END EXTRA SKILLS     -->
+
+            <div class="marginer"></div>
+        </div>
+
+        <!-- END LEFT FRAME -->
+
+        <div class="midd-frame">
+            <div class="midd-top">
+                <div class="midd-top-div">
+                    <div class="midd-top-frame">
+
+                        <!-- Elementlar -->
+
+                        <div class="round-yellow"></div>
+                         <div class="round-green"></div>
+                          <div class="round-yellow-1"></div>
+                           <div class="round-green-1"></div>
+                            <div class="rectangle-yellow"></div>
+                             <div class="rectangle-blue"></div>
+                              <div class="triangle-red"></div>
+
+                         <!-- END Elementlar -->
+
+                          <div class="midd-top-main-text">Doctor neurologists<br>in OHSU Hospital</div>
+                           <div class="midd-top-text">Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing<br>Elit. Et, Volutpat Feugiat Placerat Lobortis. Natoque<br>Rutrum Semper Sed Suspendisse Nunc Lectus.</div>
+                            <a class="hire-button" href="#">HIRE ME <span>➜</span></a>
+                    </div>
+                    <div class="midd-top-img">
+                        <img class="midd-top-img" src="/author/images/steve.png" alt="Steve">
+                    </div>
+                </div>
+            </div>
+            <div class="midd-bot">
+               <div class="midd-bot-text">
+                 <h2>My Services</h2>
+                  <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor<br>do amet sint. Velit officia consequat duis enim velit mollit.<br>Lorem Ipsum</p>
+               </div>
+               <div class="midd-boxes">
+                    <div class="midd-box">
+                        <div class="service-icon">
+                            <img src="/author/icon/coding.svg" alt="">
+                        </div>
+                          <div class="midd-bot-main-text">Web Development</div>
+                            <div class="mid-bot-text">Blog, E-Commerce</div>
+                    </div>
+                    <div class="midd-box">
+                        <div class="service-icon">
+                            <img src="/author/icon/illustration.svg" alt="">
+                        </div>
+                         <div class="midd-bot-main-text">UI/UX Design</div>
+                          <div class="mid-bot-text">Mobile App, Website Design</div>
+                    </div>
+                    <div class="midd-box">
+                        <div class="service-icon">
+                            <img src="/author/icon/Microphone.svg" alt="">
+                        </div>
+                          <div class="midd-bot-main-text">Sound Design</div>
+                            <div class="mid-bot-text">Voice Over, Beat Making</div>
+                    </div>
+                    <div class="midd-box">
+                        <div class="service-icon">
+                            <img src="/author/icon/game-development.svg" alt="">
+                        </div>
+                          <div class="midd-bot-main-text">Game Design</div>
+                           <div class="mid-bot-text">Character Design, Props & Objects</div>
+                    </div>
+                    <div class="midd-box">
+                        <div class="service-icon">
+                            <img src="/author/icon/Photographer.svg" alt="">
+                        </div>
+                          <div class="midd-bot-main-text">Photography</div>
+                           <div class="mid-bot-text">Portrait, Product Photography</div>
+                    </div>
+                    <div class="midd-box">
+                         <div class="midd-bot-main-text">Advertising</div>
+                          <div class="mid-bot-text">Lorem Ipsum Dolor Sit Amet, Consectetur Adipisicing Elit. Vitae Nulla Diam In Ac Dictum A Urna Viverra Morbi.</div>
+                        <a href="#" class="order-link">ORDER NOW ›</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right-frame">
+            <div class="right-icons">
+                <div class="moon">
+                    <img src="/author/icon/Contrast.svg" alt="Appearance">
+                </div>
+                <a class="selected" href="#" aria-label="Home"><img src="/author/icon/Home.svg" alt="">
+                </a>
+                <a href="#" aria-label="Services"><img src="/author/icon/file-code.svg" alt="">
+                </a>
+                <a href="#" aria-label="Education"><img src="/author/icon/cv.svg" alt="">
+                </a>
+                <a href="#" aria-label="Work"><img src="/author/icon/Vector.svg" alt="">
+                </a>
+                <a href="#" aria-label="Portfolio"><img src="/author/icon/Blog.svg" alt="">
+                </a>
+                <a href="#" aria-label="Contact"><img src="/author/icon/Contact.svg" alt="">
+                </a>
+        </div>
+    </div>
+ </div>
+</body>
+
+</html>

@@ -1,7 +1,7 @@
 {
-"name": "Steve",
+"name": "ADAM",
 "profession": "Software Enginer",
-"age": 20,
+"age": 22,
 "residence": "S.Korea",
 "Languages": ["Uzbek, Korean, English"],
 "skills":["Html", "Css", "Js", "NodeJs", "Python"],
@@ -9,7 +9,7 @@
 "work_place": "IT Company",
 "service_desc": "Amet minim mollit non deserunt ullamco est sit aliqua  dolor do amet sint. Velit officia consequat ",
 "about_me": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil, consectetur vel. Omnis explicabo molestias perferendis sapiente placeat quisquam temporibus maiores! " ,
-"city": "Denau",
+"city": "Ferghana",
 "title": ["Flower", "Seedlings", "Gardner", "Old", "New"],
 "flower_desc": ["What is a Flower?", "What is a Seedling?", "Who is a Gardner?"],
 "flower_name": ["Tulip", "Daffodil", "Poppy", "Sunflower", "Bluebell", "Snowdrop", "Cherry", "blossom"],
