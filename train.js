@@ -1,10 +1,24 @@
-//     A Task
-
-function countLetter(letter, word) {
-  return word.split("").filter((harf) => harf === letter).length;
+//.    B Task
+function countDigits(str) {
+  let count = 0
+  for (let i = 0; i < str.length; i++) {
+     if (/[0-9]/.test(str[i])) {
+      count++
+     }
+  }
+  return count;
 }
+console.log(countDigits("ds2fsd34d5x676d"));
 
-console.log(countLetter("e", "engineer")); // 3
+
+
+// //     A Task
+
+// function countLetter(letter, word) {
+//   return word.split("").filter((harf) => harf === letter).length;
+// }
+
+// console.log(countLetter("e", "engineer")); // 3
 
 // NodeJS event loop va Callback functionlar
 
