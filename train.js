@@ -1,14 +1,31 @@
-//.    B Task
-function countDigits(str) {
-  let count = 0
-  for (let i = 0; i < str.length; i++) {
-     if (/[0-9]/.test(str[i])) {
-      count++
-     }
+//. C Task
+function checkContent (aka9, aka0) {
+ if (aka9.length === aka0.length) {
+  for (let i = 0; i < aka9.length; i++) {
+    if (!aka0.includes(aka9[i])) {
+      return false
+    } else {
+      return true
+    }
   }
-  return count;
+} else{
+  return false
 }
-console.log(countDigits("ds2fsd34d5x676d"));
+}
+
+console.log(checkContent ('mashaqqqat', 'qatqashma'))
+
+// //.    B Task
+// function countDigits(str) {
+//   let count = 0
+//   for (let i = 0; i < str.length; i++) {
+//      if (/[0-9]/.test(str[i])) {
+//       count++
+//      }
+//   }
+//   return count;
+// }
+// console.log(countDigits("ds2fsd34d5x676d"));
 
 
 

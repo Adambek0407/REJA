@@ -8,7 +8,7 @@ function itemTemplate(item) {
             class="edit-me btn btn-secondary btn-sm mr-1">
             O'zgartirish
        </button>
-       <button data-id="{item._id}" class="delete-me btn_danger btn-sm">O'chirish
+       <button data-id="${item._id}" class="delete-me btn_danger btn-sm">O'chirish
        </button>
         </div>
       </li> `;
@@ -31,6 +31,28 @@ document
     createField.focus();
  })
  .catch((err) =>{
-    console.log("Iltmios qaytadan harakat qiling!")
+    console.log("Iltimos qaytadan harakat qiling!")
  });
+});
+
+document.addEventListener("click", function(e) {
+    // delete oper
+    if(e.target.classList.contains("delete-me")){
+        if(confirm("Aniq o'chirmoqchimisiz?")) {
+            axios
+            .post("/delete-item", {id: e.target.getAttribute("data-id")})
+            .then(respose => {
+                console.log(respose.data);
+                e.target.parentElement.parentElement.remove();
+            })
+            .catch((err) => {
+                console.log("Iltimos qaytadan harakat qiling!")
+            });
+        }
+    }
+
+    // edit oper
+    if(e.target.classList.contains("edit-me")) {
+        alert("siz edit tugmasini bosdingiz");
+    }
 });
